@@ -1,5 +1,5 @@
-# Notes
-
-**This may be helpful when formatting that database output**
-* https://www.tutorialrepublic.com/codelab.php?topic=bootstrap-3&file=crud-data-table-for-database-with-modal-form
-* https://codepen.io/naikjavaid/pen/XPrpjr
+# After first binge night notes...
+* completed everything that is on the base site (may need to add multi table support)
+* need to do wishlist
+* need to add tkes and makes sure their attributes change when necessary
+* figure out plan for house manager
