@@ -3,3 +3,4 @@
 * need to do wishlist
 * need to add tkes and makes sure their attributes change when necessary
 * figure out plan for house manager
+* finish the report
